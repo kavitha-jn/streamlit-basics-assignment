@@ -1,0 +1,1 @@
+A streamlit app that displays sales data with a category filter and line chart.
